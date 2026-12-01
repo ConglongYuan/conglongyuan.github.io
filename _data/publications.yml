@@ -8,7 +8,9 @@
   role: "corresponding"
   url: "https://doi.org/10.1016/j.optmat.2026.118702"
   image: "/images/publications/optmat-2027-helical-memory.webp"
-  image_alt: ""
+  image_alt: "UV polymerization and template removal produce chiral porous polymer films with storage-history-dependent refilling and helical pitch."
+  image_width: 720
+  image_height: 720
 
 - id: "apl-2026-wall-defects"
   year: 2026
