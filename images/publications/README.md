@@ -5,13 +5,15 @@ Each publication has its own image file, referenced in `_data/publications.yml`.
 ## Replace an image
 
 1. Find the paper below and replace its `.webp` file with the verified TOC / graphical abstract for that exact paper.
-2. Preserve the filename. A 600 px wide image is sufficient; keep its original aspect ratio and aim for under 100 KB.
+2. Preserve the filename. A 600–720 px wide image is sufficient; keep its original aspect ratio and aim for under 100 KB.
 3. Set `image_alt` in `_data/publications.yml` to a concise description of the real image. If using JPG or PNG instead, also change `image` to that filename.
-4. Commit the image and any data changes. The page uses a 3:2 frame with `object-fit: contain`: artwork is never cropped or stretched.
+4. Commit the image and any data changes. Set `image_width` and `image_height` to the actual pixel dimensions. The frame follows that aspect ratio with `object-fit: contain`; entries without dimensions retain a 3:2 frame. Artwork is never cropped or stretched.
 
 ## Asset status — 2026-12-01
 
-All 17 files currently contain a plain white 600 × 400 WebP placeholder (54 bytes each). No publisher artwork has been included yet. Wiley issue pages and RSC / ScienceDirect image retrieval encountered access verification; a blank frame does not mean the article has no graphical abstract. No journal cover, body figure, or AI image was substituted for a TOC. The new Applied Physics Letters entry also uses a blank frame pending verified TOC artwork.
+The APL 2026 wall-defects TOC was supplied directly by the author on 2026-12-01 as `6. Highlight_20261018.jpg` (5530 × 5260, 2,570,059 bytes). Its complete artwork is preserved in `apl-2026-wall-defects.webp` (720 × 685, 57,726 bytes; WebP quality 85), a 97.8% size reduction. The thumbnail frame follows its original proportions and aligns with the top of the paper text.
+
+The remaining 16 entries still contain white placeholders pending author-supplied images. A placeholder does not imply that a paper has no TOC. Future images will be supplied one at a time by the author and matched to their paper before optimization.
 
 Article titles and authors are preserved from the existing site. Missing links were checked against publisher records and Crossref metadata; DOI links resolve to the official publisher. The newly accepted Optical Materials article retains its accepted status.
 

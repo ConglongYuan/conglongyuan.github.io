@@ -61,8 +61,8 @@ studio_page: true
     <div class="publication-stack">
       {% for paper in site.data.publications %}
       <article class="pub-item" id="{{ paper.id }}" aria-labelledby="{{ paper.id }}-title">
-        <a class="pub-item__toc" href="{{ paper.url | escape }}" aria-label="Journal page: {{ paper.title | escape }}">
-          <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" width="600" height="400" loading="lazy" decoding="async">
+        <a class="pub-item__toc" style="--toc-ratio: {{ paper.image_width | default: 600 }} / {{ paper.image_height | default: 400 }}" href="{{ paper.url | escape }}" aria-label="Journal page: {{ paper.title | escape }}">
+          <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" width="{{ paper.image_width | default: 600 }}" height="{{ paper.image_height | default: 400 }}" loading="lazy" decoding="async">
         </a>
         <div class="pub-item__content">
           <div class="pub-item__meta"><span class="pub-item__year">{{ paper.year }}</span><span class="pub-item__role">{{ paper.role }}</span></div>
