@@ -10,6 +10,16 @@
   image: "/images/publications/optmat-2027-helical-memory.webp"
   image_alt: ""
 
+- id: "apl-2026-wall-defects"
+  year: 2026
+  title: "Electric-field-directed reconfiguration pathways of liquid crystalline wall defects"
+  authors: "Song C, <strong>Yuan C*</strong>, Luo D*, Zheng Z-G*"
+  venue: "Applied Physics Letters 129(22), 222701"
+  role: "co-corresponding"
+  url: "https://doi.org/10.1063/5.0350859"
+  image: "/images/publications/apl-2026-wall-defects.webp"
+  image_alt: ""
+
 - id: "afm-2026-tricomi-gaussian"
   year: 2026
   title: "Generalized Tricomi–Gaussian Beams as a Structured Light Framework Enabled by Liquid-Crystal Geometric-Phase Polymer"
