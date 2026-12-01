@@ -18,7 +18,9 @@
   role: "co-corresponding"
   url: "https://doi.org/10.1063/5.0350859"
   image: "/images/publications/apl-2026-wall-defects.webp"
-  image_alt: ""
+  image_alt: "Three liquid-crystal wall-defect relaxation pathways after switching off the electric field, with director-field models below."
+  image_width: 720
+  image_height: 685
 
 - id: "afm-2026-tricomi-gaussian"
   year: 2026

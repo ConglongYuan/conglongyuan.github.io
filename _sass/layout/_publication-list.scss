@@ -8,7 +8,8 @@
 .pub-item__toc {
   display: block;
   overflow: hidden;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: var(--toc-ratio, 3 / 2);
+  align-self: start;
   background: #fff;
   border: 1px solid var(--studio-line);
   border-radius: 3px;
