@@ -9,15 +9,16 @@ Each publication has its own image file, referenced in `_data/publications.yml`.
 3. Set `image_alt` in `_data/publications.yml` to a concise description of the real image. If using JPG or PNG instead, also change `image` to that filename.
 4. Commit the image and any data changes. The page uses a 3:2 frame with `object-fit: contain`: artwork is never cropped or stretched.
 
-## Asset status — 2026-11-20
+## Asset status — 2026-12-01
 
-All 16 files currently contain a plain white 600 × 400 WebP placeholder (54 bytes each). No publisher artwork has been included yet. Wiley issue pages and RSC / ScienceDirect image retrieval encountered access verification; a blank frame does not mean the article has no graphical abstract. No journal cover, body figure, or AI image was substituted for a TOC.
+All 17 files currently contain a plain white 600 × 400 WebP placeholder (54 bytes each). No publisher artwork has been included yet. Wiley issue pages and RSC / ScienceDirect image retrieval encountered access verification; a blank frame does not mean the article has no graphical abstract. No journal cover, body figure, or AI image was substituted for a TOC. The new Applied Physics Letters entry also uses a blank frame pending verified TOC artwork.
 
 Article titles and authors are preserved from the existing site. Missing links were checked against publisher records and Crossref metadata; DOI links resolve to the official publisher. The newly accepted Optical Materials article retains its accepted status.
 
 | File | Paper | Official article |
 | --- | --- | --- |
 | `optmat-2027-helical-memory.webp` | 2027 — Programmable helical-memory chiral porous polymer films for storage-history-responsive photonics | [Journal page](https://doi.org/10.1016/j.optmat.2026.118702) |
+| `apl-2026-wall-defects.webp` | 2026 — Electric-field-directed reconfiguration pathways of liquid crystalline wall defects | [Journal page](https://doi.org/10.1063/5.0350859) |
 | `afm-2026-tricomi-gaussian.webp` | 2026 — Generalized Tricomi–Gaussian Beams as a Structured Light Framework Enabled by Liquid-Crystal Geometric-Phase Polymer | [Journal page](https://doi.org/10.1002/adfm.78528) |
 | `afm-2026-holographic-devices.webp` | 2026 — Advances in Liquid Crystal Holographic Devices: Recent Research Progress | [Journal page](https://doi.org/10.1002/adfm.75304) |
 | `am-2025-electro-thermo.webp` | 2025 — Electro-Thermo Cooperative Responsiveness of Cholesteric Heliconical Photonics Architectures Featuring Adaptative Sensitivity | [Journal page](https://doi.org/10.1002/adma.202507000) |
