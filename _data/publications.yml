@@ -64,7 +64,9 @@
   role: "corresponding"
   url: "https://doi.org/10.1063/5.0281634"
   image: "/images/publications/jcp-2025-thioether-dimers.webp"
-  image_alt: ""
+  image_alt: "Graphical summary of twist-bend nematic phases and heliconical superstructures in thioether-linked liquid crystal dimers."
+  image_width: 720
+  image_height: 564
 
 - id: "aom-2025-smectic-defects"
   year: 2025
