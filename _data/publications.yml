@@ -32,7 +32,9 @@
   role: "corresponding"
   url: "https://doi.org/10.1002/adfm.78528"
   image: "/images/publications/afm-2026-tricomi-gaussian.webp"
-  image_alt: ""
+  image_alt: "Tricomi-Gaussian beam framework with structured-light intensity patterns and geometric-phase designs for BG and ABG beams."
+  image_width: 720
+  image_height: 689
 
 - id: "afm-2026-holographic-devices"
   year: 2026

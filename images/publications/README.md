@@ -15,7 +15,9 @@ The APL 2026 wall-defects TOC was supplied directly by the author on 2026-12-01 
 
 The Optical Materials 2027 helical-memory TOC was supplied directly by the author on 2026-12-01 as `TOC.jpg` (3307 × 3307). Its complete artwork is preserved in `optmat-2027-helical-memory.webp` (720 × 720; WebP quality 85), using the existing proportional thumbnail layout.
 
-The remaining 15 entries still contain white placeholders pending author-supplied images. A placeholder does not imply that a paper has no TOC. Future images will be supplied one at a time by the author and matched to their paper before optimization.
+The AFM 2026 e78528 TOC was supplied directly by the author on 2026-12-01 as a 1604 × 1535 PNG. The complete artwork and transparency are preserved in `afm-2026-tricomi-gaussian.webp` (720 × 689; WebP quality 85), using the existing proportional thumbnail layout.
+
+The remaining 14 entries still contain white placeholders pending author-supplied images. A placeholder does not imply that a paper has no TOC. Future images will be supplied one at a time by the author and matched to their paper before optimization.
 
 Article titles and authors are preserved from the existing site. Missing links were checked against publisher records and Crossref metadata; DOI links resolve to the official publisher. The newly accepted Optical Materials article retains its accepted status.
 
