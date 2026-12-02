@@ -98,7 +98,9 @@
   role: "first"
   url: "https://doi.org/10.1016/j.giant.2024.100290"
   image: "/images/publications/giant-2024-stable-nematics.webp"
-  image_alt: ""
+  image_alt: "Crystallization times of CBnCB mixtures, with polarized micrographs of samples T-2 and T-3, which crystallized after 450 and 410 days."
+  image_width: 720
+  image_height: 449
 
 - id: "aom-2024-soft-lens"
   year: 2024
