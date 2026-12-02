@@ -110,7 +110,9 @@
   role: "co-first"
   url: "https://doi.org/10.1002/adom.202401430"
   image: "/images/publications/aom-2024-soft-lens.webp"
-  image_alt: ""
+  image_alt: "Light reshapes a liquid-crystal polymer film to tune lens focal length. Alignment patterns produce a quasi-cone, a paraboloid and a paraboloid array."
+  image_width: 720
+  image_height: 399
 
 - id: "matter-2023-hyper-stable"
   year: 2023
