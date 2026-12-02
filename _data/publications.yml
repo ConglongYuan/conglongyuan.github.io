@@ -86,7 +86,9 @@
   role: "corresponding"
   url: "https://opg.optica.org/col/abstract.cfm?uri=col-23-1-011602"
   image: "/images/publications/col-2025-film-diffraction.webp"
-  image_alt: ""
+  image_alt: "UV and visible light bend and flatten a diffractive film, shifting the red diffraction spots on a screen."
+  image_width: 720
+  image_height: 537
 
 - id: "giant-2024-stable-nematics"
   year: 2024
