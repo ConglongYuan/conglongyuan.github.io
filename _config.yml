@@ -166,8 +166,26 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # Keep template demos and repository documentation out of the public build.
+  - AGENTS.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - images/publications/README.md
+  - images/covers/README.md
+  - images/concepts/README.md
+  - files/bibtex1.bib
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

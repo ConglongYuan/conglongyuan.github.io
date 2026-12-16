@@ -1,49 +1,50 @@
 ---
 permalink: /
-title:
-excerpt: "Conglong Yuan studies how liquid crystals organize—and shape light."
+title: Light in a soft helix
+excerpt: Conglong Yuan studies liquid crystal elasticity, defects and soft photonics at ECUST in Shanghai.
 homepage: true
 author_profile: false
 redirect_from:
-  - /about/
-  - /about.html
+- /about/
+- /about.html
+layout: atelier
+section_key: home
 ---
 
-<div class="home-shell studio-wrap">
-  <section class="home-intro" aria-labelledby="home-title">
-    <div class="home-intro__copy">
-      <p class="home-name">Conglong Yuan <span lang="zh-CN">袁丛龙</span></p>
-      <p class="home-role">Lecturer · School of Physics · ECUST</p>
-      <h1 id="home-title">How liquid crystals organize<span>—and <em>shape light.</em></span></h1>
-      <p class="home-lede">I study how elasticity, boundaries, and external fields organize liquid crystals, and how their structures shape optical responses.</p>
-      <a class="home-explore" href="{{ '/research/' | relative_url }}">Explore the research <span aria-hidden="true">↗</span></a>
-    </div>
-    <a class="home-theme home-theme--lead" href="{{ '/research/#elasticity-order' | relative_url }}">
-      <img src="{{ '/images/concepts/elasticity-order-800.webp' | relative_url }}" srcset="{{ '/images/concepts/elasticity-order-480.webp' | relative_url }} 480w, {{ '/images/concepts/elasticity-order-800.webp' | relative_url }} 800w, {{ '/images/concepts/elasticity-order-1200.webp' | relative_url }} 1200w" sizes="(max-width: 800px) calc(100vw - 36px), (max-width: 1268px) 55vw, 670px" alt="Conceptual blue and violet molecular rods forming a curved, ordered sheet." width="1200" height="800" fetchpriority="high" decoding="async">
-      <div class="home-theme__caption">
-        <h2><span class="home-theme__number">01</span> Elasticity &amp; Order <span class="home-theme__arrow" aria-hidden="true">↗</span></h2>
-        <p>How molecular design and competing elastic modes select soft structures.</p>
-      </div>
-    </a>
-  </section>
-
-  <section class="home-directions" aria-label="Further research directions">
-    <div class="home-directions__grid">
-      <a class="home-theme" href="{{ '/research/#defects-boundaries' | relative_url }}">
-        <img src="{{ '/images/concepts/defects-boundaries-800.webp' | relative_url }}" srcset="{{ '/images/concepts/defects-boundaries-480.webp' | relative_url }} 480w, {{ '/images/concepts/defects-boundaries-800.webp' | relative_url }} 800w, {{ '/images/concepts/defects-boundaries-1200.webp' | relative_url }} 1200w" sizes="(max-width: 600px) calc(100vw - 36px), (max-width: 1268px) 47vw, 590px" alt="Conceptual liquid-crystal orientations bending and swirling between curved boundaries." width="1200" height="800" loading="lazy" decoding="async">
-        <div class="home-theme__caption">
-          <h2><span class="home-theme__number">02</span> Defects &amp; Boundaries <span class="home-theme__arrow" aria-hidden="true">↗</span></h2>
-          <p>How interfaces and external fields organize and reconfigure liquid-crystal textures.</p>
-        </div>
-      </a>
-      <a class="home-theme" href="{{ '/research/#soft-photonics' | relative_url }}">
-        <img src="{{ '/images/concepts/soft-photonics-800.webp' | relative_url }}" srcset="{{ '/images/concepts/soft-photonics-480.webp' | relative_url }} 480w, {{ '/images/concepts/soft-photonics-800.webp' | relative_url }} 800w, {{ '/images/concepts/soft-photonics-1200.webp' | relative_url }} 1200w" sizes="(max-width: 600px) calc(100vw - 36px), (max-width: 1268px) 47vw, 590px" alt="Conceptual patterned liquid-crystal panel interacting with an artistic optical wavefront." width="1200" height="800" loading="lazy" decoding="async">
-        <div class="home-theme__caption">
-          <h2><span class="home-theme__number">03</span> Soft Photonics <span class="home-theme__arrow" aria-hidden="true">↗</span></h2>
-          <p>How ordered materials control spectra, polarization, and wavefronts.</p>
-        </div>
-      </a>
-    </div>
-    <p class="home-art-credit">AI-generated conceptual illustrations.</p>
-  </section>
+<div class="page-content" markdown="0">
+<main id="stage">
+<div id="poster"><picture><source media="(orientation:portrait)" srcset="/assets/atelier/slim4.webp"><img src="/assets/atelier/wide4.webp" alt="An iridescent liquid crystal helix"></picture></div>
+<canvas aria-label="Three-dimensional liquid crystal helix. Drag to rotate. Scroll to zoom. Use arrow keys to change the view, and zero to reset." tabindex="0"></canvas>
+<div class="wash"></div>
+<section id="intro">
+<div class="label">Lecturer in Physics · ECUST</div>
+<h1>Light in a<br><em>soft helix<span class="dot">.</span></em></h1>
+<p class="about">I study how liquid crystals bend, twist and shape the light we see.</p>
+<div class="home-links"><a class="go" href="/research/">Explore research <span aria-hidden="true">→</span></a><button class="story" aria-haspopup="dialog">Behind the scene</button></div><noscript><a href="https://doi.org/10.1002/adma.202507000">Read the paper ↗</a></noscript>
+</section>
+<footer>
+<div id="tuner" class="group">
+<button class="circle" id="play" aria-pressed="false" aria-label="Play animation"><svg viewBox="0 0 24 24" stroke="none" fill="currentColor"><path class="hold" d="M8 5V19M16 5V19" stroke-width="2.7" stroke-linecap="butt"/><path class="start" d="M7 4L20 12L7 20Z" fill="currentColor"/></svg></button>
+<div id="track">
+<div class="trackheader"><label for="field">Electric field</label><output for="field" id="color" aria-live="off">Cyan</output></div>
+<div class="rail"><input type="range" min="0" max="1000" value="675" step="1" id="field" title="Slide right to increase the field"></div>
+</div>
+</div>
+<div class="group" id="actions">
+<div id="hint"><svg viewBox="0 0 32 20"><ellipse cx="16" cy="10" rx="5" ry="5"/><path d="M4 10H0L4 6 M0 10L4 14 M28 6L32 10L28 14 M32 10H28"/></svg>Drag to rotate</div>
+<button class="circle" id="sound" aria-label="Turn sound on" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="on" d="M15.5 8.5Q18.7 12 15.5 15.5M18.5 5Q25 12 18.5 19"/><path class="off" d="M16 10L21 15M21 10L16 15"/></svg></button>
+<button class="circle" id="view" aria-label="Enter immersive view" aria-pressed="false"><svg viewBox="0 0 24 24"><path class="enter" d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/><path class="leave" d="M9 4V9H4M20 9H15V4M4 15H9V20M15 20V15H20"/></svg></button>
+</div>
+</footer>
+</main>
+<dialog id="story" aria-labelledby="title">
+<button class="circle" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button>
+<div class="ref">Liquid crystals · Structural color</div>
+<h2 id="title">What gives a helix<br><em>its color?</em></h2>
+<p>In the lab, we held a liquid crystal at 24 °C and turned up the electric field. Under the microscope, the sample changed from red through green to deep blue.</p>
+<p>The direction of molecular alignment turns as you move along the helix. A stronger field shortens the distance over which it makes a full turn. This shorter pitch shifts the reflected light toward blue.</p>
+<p class="comment">The ribbon is an artistic interpretation. Figure 1c shows what we saw under the microscope.</p>
+<a class="molecular" href="/research/#elasticity-order">Explore the molecular structure →</a>
+<a class="source" target="_blank" rel="noopener" href="https://doi.org/10.1002/adma.202507000"><span>Conglong Yuan et al.<br><small>Advanced Materials · 2025 · 2507000</small></span><svg viewBox="0 0 24 24"><path d="M5 19L19 5M6 5H19V18"/></svg></a>
+</dialog>
 </div>
