@@ -119,6 +119,17 @@ dialog .source{display:flex;justify-content:space-between;align-items:center;pad
  .home-links{gap:18px}.home-links .go,.home-links .story{font-size:13px}.go{gap:6px}
 }
 
+.honor-link{display:flex;width:fit-content;align-items:center;gap:.65em;margin-top:clamp(10px,2svh,28px);padding:6px 0;color:#d3dde4;font-size:clamp(13px,.99vw,16px);pointer-events:auto;text-shadow:0 1px 6px #040b17}
+.honor-link svg{width:.85em;height:.85em;color:var(--tone)}
+.honor-link time{color:var(--tone);letter-spacing:.06em;border-right:1px solid var(--stroke);padding-right:.65em;line-height:1}
+.honor-link:hover,.honor-link:focus-visible{color:var(--tone)}
+@media(max-width:400px),(max-height:500px){.honor-link{font-size:12px;margin-top:6px;gap:.5em}}
+@media(orientation:portrait),(max-height:565px){
+ .honor-link{position:relative;isolation:isolate;color:#f0f7ff}
+ .honor-link:before{content:"";position:absolute;inset:0 -7px;z-index:-1;background:#050d19a8;box-shadow:0 0 10px #050d1999;border-radius:5px}
+}
+@media(orientation:landscape) and (max-height:350px){#intro .label{display:none}.home-links{margin-top:9px}}
+@media(max-width:350px){.honor-link{font-size:11px}}
 .molecular{display:inline-block;margin:0 0 22px;color:var(--tone);font-size:15px}
 .molecular:hover{text-decoration:underline;text-underline-offset:4px}
 @media (max-width:370px) and (orientation:portrait){

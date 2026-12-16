@@ -68,6 +68,13 @@ excerpt: Experience, education and honors of Conglong Yuan.
 <section class="ledger" id="honors">
 <h2>Selected honors</h2>
 <div class="entries">
+<article class="entry" id="postdoctoral-funding-2026">
+<div class="date">2026</div>
+<div>
+<h3>Tier 2 Funding for Postdoctoral Research Performance</h3>
+<p lang="zh-CN">2026年度博士后科研业绩评估考核资助（二档）</p>
+</div>
+</article>
 <article class="entry">
 <div class="date">2025</div>
 <div>

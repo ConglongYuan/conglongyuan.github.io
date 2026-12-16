@@ -20,7 +20,9 @@ section_key: home
 <div class="label">Lecturer in Physics · ECUST</div>
 <h1>Light in a<br><em>soft helix<span class="dot">.</span></em></h1>
 <p class="about">I study how liquid crystals bend, twist and shape the light we see.</p>
-<div class="home-links"><a class="go" href="/research/">Explore research <span aria-hidden="true">→</span></a><button class="story" aria-haspopup="dialog">Behind the scene</button></div><noscript><a href="https://doi.org/10.1002/adma.202507000">Read the paper ↗</a></noscript>
+<div class="home-links"><a class="go" href="/research/">Explore research <span aria-hidden="true">→</span></a><button class="story" aria-haspopup="dialog">Behind the scene</button></div>
+<a class="honor-link" href="/cv/#honors"><time datetime="2026">2026</time> Postdoctoral research funding · Tier 2 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+<noscript><a href="https://doi.org/10.1002/adma.202507000">Read the paper ↗</a></noscript>
 </section>
 <footer>
 <div id="tuner" class="group">
