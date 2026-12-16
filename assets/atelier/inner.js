@@ -4,6 +4,17 @@ const closeNav=()=>menu.setAttribute('aria-expanded','false')
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(menu.getAttribute('aria-expanded')!=='true')))
 document.addEventListener('click',e=>{if(!menu.contains(e.target))closeNav()})
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){closeNav();menu.focus()}})
+const portrait=document.querySelector('.portrait')
+const portraitView=document.querySelector('#portrait-view')
+if(portrait && portraitView?.showModal){
+ portrait.setAttribute('aria-haspopup','dialog')
+ portrait.addEventListener('click',e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+  e.preventDefault()
+  portraitView.showModal()
+ })
+ portraitView.addEventListener('click',e=>{if(e.target===portraitView)portraitView.close()})
+}
 const gallery=document.querySelector('.gallery')
 if(gallery){
  const light=document.querySelector('#lightbox'),img=light.querySelector('img')

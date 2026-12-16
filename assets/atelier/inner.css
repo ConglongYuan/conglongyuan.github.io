@@ -13,14 +13,22 @@ button{border:0;padding:0;background:transparent}
 a:focus-visible,input:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,.shelf:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 [hidden]{display:none!important}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .wrap,.page-nav{width:var(--col);margin:auto}
-.page-nav,.nav,.brand,#name,.opening,.end,.jump,.end>div+div,.refs a,.next,.pubbar,.tools,.shelf span,.indexlist a{display:flex;align-items:center}
+.page-nav,.site-links,.nav,.brand,#name,.opening,.end,.jump,.end>div+div,.refs a,.next,.pubbar,.tools,.shelf span,.indexlist a{display:flex;align-items:center}
 .page-nav{padding:clamp(25px,3.25vw,54px) 0;justify-content:space-between;position:relative;z-index:5}
 svg{display:block;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;width:24px;height:24px}
-.brand{gap:15px}.brand svg{height:43px;width:39px}#name{gap:13px;font-size:clamp(17px,1.48vw,24px);letter-spacing:-.038em;white-space:nowrap}
+.portrait{display:block;border-radius:50%;cursor:zoom-in;padding:2px;background:linear-gradient(135deg,#60b6b2,#f1d797 55%,#388587)}
+.portrait img{display:block;border-radius:50%;border:2px solid var(--paper)}
+#portrait-view{margin:auto;padding:0;border:0;border-radius:14px;width:min(760px,90vw,86vh,86dvh);background:var(--paper);box-shadow:0 18px 80px #0005}
+#portrait-view:not([open]){display:none}
+#portrait-view::backdrop{background:#020915bf;backdrop-filter:blur(9px)}
+#portrait-view img{display:block;width:100%;height:auto}
+#portrait-view button{position:absolute;right:12px;top:12px;width:40px;height:40px;display:grid;place-items:center;color:white;background:#101e28c9;border-radius:50%}
+#portrait-view button:hover{background:#105a60}
+.brand{gap:15px}#name{gap:13px;font-size:clamp(17px,1.48vw,24px);letter-spacing:-.038em;white-space:nowrap}
 #name span{font:400 .71em/1 "Noto Serif CJK SC",STSong,serif;letter-spacing:.12em;color:var(--soft)}
-.nav{gap:clamp(22px,3.1vw,60px);font-size:clamp(14px,1.07vw,18px)}
-.nav a{border-bottom:1px solid transparent;padding:5px 0}
-.nav a[aria-current],.nav a:hover{color:var(--accent);border-color:currentColor}
+.site-links,.nav{gap:clamp(22px,3.1vw,60px);font-size:clamp(14px,1.07vw,18px)}
+.site-links a{border-bottom:1px solid transparent;padding:5px 0}
+.site-links a[aria-current],.site-links a:hover{color:var(--accent);border-color:currentColor}
 #menu,#menu[aria-expanded=false] .x,#menu[aria-expanded=true] .bars{display:none}
 .opening{margin:clamp(32px,3.8vw,65px) 0 clamp(36px,4.3vw,68px);justify-content:space-between;gap:30px}
 h1,.chapter h2,.next,.annual h2,.indexlist a{font-family:Display,Georgia,serif;letter-spacing:-.05em;line-height:1.02}
@@ -104,12 +112,14 @@ figcaption{font-size:13px;color:var(--dim);line-height:1.5;text-wrap:pretty}
 @media(max-width:1030px){
  :root{--col:90vw}.ledger{grid-template-columns:20% minmax(0,1fr)}.entry{gap:16px;grid-template-columns:140px minmax(0,1fr)}.annual{grid-template-columns:12% minmax(0,1fr)}
  .refs a{display:block}.refs small{display:block;text-align:left;padding-top:4px}.lead{width:39%}
- .nav{gap:21px}.brand{gap:10px}
+ .site-links,.nav{gap:21px}.brand{gap:10px}
  .chapter,.chapter:nth-child(2){gap:4%}.chapter h2{font-size:44px}.tune{gap:12px}
 }
 @media(max-width:800px){
- :root{--col:88vw}.brand svg{width:31px;height:34px}#name{gap:10px}#name span{font-size:13px}
+ :root{--col:88vw}.portrait img{width:44px;height:44px}#name{gap:10px}#name span{font-size:13px}
  .page-nav{padding:23px 0}
+ .site-links{gap:9px;font-size:13px}
+ .site-links .home-link{padding:10px 0}
  #menu{display:grid;place-items:center;width:40px;height:40px}
  .nav{display:none;position:absolute;right:0;top:calc(100% - 12px);width:min(310px,88vw);padding:15px 22px;background:var(--paper);border:1px solid var(--rule);box-shadow:0 16px 32px #0002}
  #menu[aria-expanded=true]+.nav{display:grid;gap:2px}
@@ -233,3 +243,6 @@ body:has(dialog[open]){overflow:hidden}
  #lightbox p{font-size:13px}
 }
 @media(max-height:520px){#lightbox img{height:65dvh}}
+
+@media(max-width:400px){.site-links{gap:4px}.brand{gap:8px}#name{gap:7px;font-size:16px}#name span{font-size:12px}}
+@media(max-width:380px){#name{flex-direction:column;align-items:flex-start;gap:3px;line-height:1.2}}
