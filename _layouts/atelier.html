@@ -14,7 +14,7 @@
 <meta property="og:url" content="{{ site.url }}{{ page.permalink }}">
 <link rel="icon" type="image/svg+xml" href="/assets/atelier/mark.svg">
 <link rel="stylesheet" href="/assets/atelier/fonts.css">
-<link rel="stylesheet" href="/assets/atelier/{% if page.section_key == 'home' %}home.css?v=honors1{% else %}inner.css?v=portrait1{% endif %}">
+<link rel="stylesheet" href="/assets/atelier/{% if page.section_key == 'home' %}home.css?v=honors1{% else %}inner.css?v=optics1{% endif %}">
 {% if page.section_key == 'home' %}
 <meta name="theme-color" content="#060b14">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Conglong Yuan","alternateName":"袁丛龙","affiliation":{"@type":"Organization","name":"East China University of Science and Technology"},"url":"{{ site.url }}/","sameAs":["https://orcid.org/0000-0002-0336-9837","https://github.com/ConglongYuan"]}</script>
@@ -63,7 +63,14 @@
  <img src="/assets/atelier/portrait.webp" alt="A scholar in teal robes with a sword and a halo of iridescent light." width="1254" height="1254">
  <form method="dialog"><button aria-label="Close portrait" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg></button></form>
 </dialog>
-<script src="/assets/atelier/inner.js?v=portrait1"></script>
-{% if page.section_key == 'research' %}<script src="/assets/atelier/research.js"></script>{% endif %}
+{% if page.section_key == 'projects' or page.section_key == 'cv' or page.section_key == 'research' %}
+<dialog id="fullpic" aria-labelledby="figure-caption">
+ <form method="dialog"><button type="submit" aria-label="Close image" autofocus>×</button></form>
+ <img alt="">
+ <p id="figure-caption"></p>
+</dialog>
+{% endif %}
+<script src="/assets/atelier/inner.js?v=optics1"></script>
+{% if page.section_key == 'research' %}<script src="/assets/atelier/experiments.js"></script><script src="/assets/atelier/research.js"></script>{% endif %}
 {% endif %}
 </body></html>

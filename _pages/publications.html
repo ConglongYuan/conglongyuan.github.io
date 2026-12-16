@@ -22,6 +22,10 @@ excerpt: Selected first, co-first and corresponding author publications, includi
 {% endfor %}
 </div>
 </details>
+<div class="figure-filter">
+<button id="figures-only" type="button" aria-pressed="false" hidden>Paper figures only</button>
+<a href="#credits">Image credits ↓</a>
+</div>
 <div class="pubbar">
 <p># Co-first author <i>·</i> * Corresponding author</p>
 <div class="tools"><label><span class="sr">Search papers</span><input type="search" id="query" placeholder="Title, author or journal" autocomplete="off"></label>
@@ -45,11 +49,17 @@ excerpt: Selected first, co-first and corresponding author publications, includi
 <p class="authors">{{ paper.authors }}</p><p class="venue">{{ paper.venue | escape }}</p>
 </div>
 {% if paper.image and paper.image != "" and paper.image_alt and paper.image_alt != "" %}
-<a href="{{ paper.image }}" class="artlink toc" data-label="{{ paper.venue | escape }}" aria-label="Enlarge artwork for {{ paper.title | escape }}"><img width="{{ paper.image_width }}" height="{{ paper.image_height }}" src="{{ paper.image }}" alt="{{ paper.image_alt | escape }}" loading="lazy" decoding="async"></a>
+<a href="{{ paper.image }}" class="artlink toc{% if paper.figure_label %} paper-figure{% endif %}" data-label="{{ paper.venue | escape }}{% if paper.figure_label %} · {{ paper.figure_label | escape }}{% endif %}" aria-label="Enlarge artwork for {{ paper.title | escape }}"><img width="{{ paper.image_width }}" height="{{ paper.image_height }}" src="{{ paper.image }}" alt="{{ paper.image_alt | escape }}" loading="lazy" decoding="async">{% if paper.figure_label %}<small>{{ paper.figure_label | escape }}</small>{% endif %}</a>
 {% endif %}
 </article>
 {% if forloop.last %}</div></section>{% endif %}
 {% endfor %}
+</section>
+<section class="attribution" id="credits">
+<h2>Image credits</h2>
+<p>Adapted figures from <a href="https://doi.org/10.1002/adma.202507000" target="_blank" rel="noopener">C. Yuan et al., Advanced Materials (2025)</a> and <a href="https://doi.org/10.1002/adom.202500233" target="_blank" rel="noopener">G. Jiao et al., Advanced Optical Materials (2025)</a> show selected panels rearranged for this site.</p>
+<p>© 2022 B. Liu, C.-L. Yuan, H.-L. Hu et al. <a href="https://doi.org/10.1038/s41467-022-30486-2" target="_blank" rel="noopener">Nature Communications 13, 2712, Fig. 2</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p>
+<p>© 2019 C.-L. Yuan et al. <a href="https://doi.org/10.1126/sciadv.aax9501" target="_blank" rel="noopener">Science Advances 5, eaax9501, Fig. 4</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>.</p>
 </section>
 <dialog id="lightbox" aria-label="Article artwork">
 <button type="button" class="close-image" aria-label="Close">×</button>

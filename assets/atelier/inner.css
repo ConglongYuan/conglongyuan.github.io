@@ -246,3 +246,109 @@ body:has(dialog[open]){overflow:hidden}
 
 @media(max-width:400px){.site-links{gap:4px}.brand{gap:8px}#name{gap:7px;font-size:16px}#name span{font-size:12px}}
 @media(max-width:380px){#name{flex-direction:column;align-items:flex-start;gap:3px;line-height:1.2}}
+/* Illustrated introductions, with a full image view shared by the experiments. */
+.spread figcaption,.switch,.experiment .setting-line,.picbar,#patterns,.figure-filter{display:flex;align-items:center}
+.spread{display:grid;grid-template-columns:37fr 58fr;align-items:center;gap:5%;margin:clamp(25px,3.3vw,52px) 0 clamp(44px,4.45vw,75px)}
+.spread h1{line-height:.91;font-size:clamp(60px,6.7vw,106px)}
+.spread h1 em{color:var(--accent)}
+.spread .lead{margin:26px 0 23px;width:95%;max-width:43ch;font-size:clamp(15px,1.15vw,18px);line-height:1.58}
+.zoom,.zoom img{width:100%;display:block}
+.zoom{cursor:zoom-in}
+.zoom img{height:auto;max-height:51svh;object-fit:contain}
+.spread figcaption,.experiment .setting-line,.picbar,.figure-filter{justify-content:space-between}
+.spread figcaption{margin-top:11px;gap:7px;font-size:14px;line-height:1.4}
+.spread figcaption i{font:italic 21px/1.1 Display,Georgia,serif;color:var(--ink)}
+.spread small{font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+#fullpic::backdrop{background:#031014cd;backdrop-filter:blur(6px)}
+#fullpic{padding:0;border:0;background:#122329;color:#f3f5ed;max-width:95vw;max-height:92svh;overflow:auto}
+#fullpic img{display:block;max-width:94vw;max-height:80svh;width:auto;height:auto;margin:auto}
+#fullpic p{font:13px/1.45 Sans,sans-serif;padding:12px 18px;max-width:94vw}
+#fullpic form{position:sticky;top:8px;z-index:2;height:0}
+#fullpic form button{position:absolute;right:10px;top:2px;border-radius:50%;width:40px;height:40px;font-size:25px;line-height:34px;background:#0e222cdf;color:white}
+
+/* Published microscope images. Keep the source panel proportions at all sizes. */
+.lab{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,55fr);gap:6%;align-items:center;padding:46px 0 50px;border-top:1px solid var(--rule)}
+.lab h2{margin:20px 0;font:400 clamp(42px,4.5vw,76px)/1 Display,serif;letter-spacing:-.045em;text-wrap:balance}
+.lab h2 em{color:var(--accent)}
+.labText p{max-width:50ch;color:var(--soft);font-size:clamp(16px,1.17vw,20px)}
+.switch,#patterns{gap:clamp(12px,1.65vw,25px)}
+.switch{margin:25px 0 21px}
+.lab button{padding:5px 0;border-bottom:1px solid transparent}
+.switch button{font-size:16px}
+.lab button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.labCredit,#stateHint{color:var(--dim);font-size:13px;line-height:1.7}
+.labCredit a,.attribution a,.figure-filter button{border-bottom:1px solid var(--rule)}
+.picbar{font-size:14px;color:var(--soft);min-height:42px}
+#showfigure{color:var(--accent)}
+.samples{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.lab .sample{color:var(--soft);font-size:13px;padding:0;border:none;font-variant-numeric:tabular-nums}
+.lab .sample span{display:block;width:100%;background-repeat:no-repeat}
+.lab .sample[aria-pressed=true] span{outline:2px solid var(--accent);outline-offset:3px}
+.lab .sample:not([aria-pressed=true]):hover span{outline:1px solid var(--accent);outline-offset:3px}
+.experiment .setting-line{font-size:15px;color:var(--ink);margin-top:7px}
+.experiment output{font-size:20px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.experiment input{width:100%;height:30px;margin:3px 0;accent-color:var(--accent)}
+.viewplate{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;gap:clamp(15px,2vw,32px);padding:15px 0 14px}
+.lab #enlarged{padding:0;width:100%;display:block;position:relative;cursor:zoom-in;border:0}
+#enlarged span{display:block;width:100%;background-repeat:no-repeat}
+.lab:not(.freq) .samples{grid-template-columns:1fr}
+.lab:not(.freq) .sample{display:grid;grid-template-columns:30% 1fr;align-items:center;text-align:left;gap:11%;font-size:clamp(13px,1.08vw,17px)}
+.lab .sample{position:relative}
+.lab:not(.freq) .sample[aria-pressed=true]:after{content:"";height:6px;width:6px;background:var(--accent);border-radius:50%;position:absolute;right:4%}
+#experiments .sample span,#experiments #enlarged span{background-image:var(--frame)}
+
+/* Figures are distinct from journal covers and graphical abstracts. */
+.figure-filter{color:var(--accent);font-size:14px;padding:18px 0 0}
+#figures-only[aria-pressed=true]{color:var(--paper);background:var(--ink);padding:5px 12px}
+.attribution{padding-top:24px;border-top:1px solid var(--rule);font-size:14px;color:var(--dim)}
+.attribution h2,.attribution p{margin-bottom:9px}
+.toc.paper-figure{display:flex;flex-direction:column;justify-content:center;align-items:center;height:135px}
+.toc.paper-figure img{max-height:110px}
+.toc.paper-figure small{font-size:12px;color:var(--soft);margin-top:6px}
+@media(min-width:801px) and (max-width:1080px){.spread{grid-template-columns:40fr 56fr;gap:4%}.spread .lead{width:100%;font-size:15px}.lab{gap:4%}.picbar{font-size:12px}}
+@media(max-width:800px){
+ .spread{display:flex;flex-direction:column;gap:18px;align-items:stretch;margin:24px 0 27px}
+ .bio{display:contents}.spread h1{font-size:clamp(39px,10.6vw,74px);order:1}.spread h1 br{display:none}
+ .spread figure{order:2}.spread .lead{order:3;width:100%;margin:0;font-size:16px}.spread .jump{order:4}
+ .spread figcaption{margin-top:8px}.spread figcaption i{font-size:18px}.spread small{font-size:9px}
+ .lab{display:flex;flex-direction:column;gap:14px;align-items:stretch;padding:26px 0 30px}
+ .labText{display:contents}.labText .number{order:1}.lab h2{order:2;font-size:clamp(37px,8.2vw,53px);margin:0}
+ .lab .switch{order:3;margin:0}.experiment{order:4}.labText p{order:5}.labCredit{order:6}
+ .switch{gap:22px}.switch button{font-size:15px}
+ .picbar,#stateHint,.lab .sample,.labCredit{font-size:12px}
+ .experiment .setting-line{margin:0}
+ .lab .sample[aria-pressed=true] span{outline:1px solid var(--accent);outline-offset:2px}
+ .toc.paper-figure{height:auto;min-height:105px;width:120px;align-items:start}
+ .jump{row-gap:4px}
+}
+@media(max-width:590px){
+ .opening .jump{gap:16px}
+ .picbar{font-size:12px}
+ .figure-filter{font-size:13px}
+}
+@media(max-width:375px){
+ .spread h1{font-size:10.6vw}
+ .lab .sample{font-size:10px}.lab .number{font-size:10px}
+ #patterns{gap:9px}.picbar{font-size:11px}
+}
+@media(max-width:550px){
+ .lab .samples{gap:6px}
+ .lab:not(.freq) .sample{gap:10%;font-size:12px}
+ .lab:not(.freq) .sample[aria-pressed=true]:after{display:none}
+ .lab .viewplate{gap:14px}
+ .lab .sample[aria-pressed=true] span{outline-offset:1px}
+ .lab .number{font-size:10px}
+ .lab .experiment .setting-line{font-size:13px}
+ .lab .experiment output{font-size:17px}
+}
+@media(max-width:800px){
+ .shelf a{flex:0 0 min(34vw,175px)}
+ .shelf{gap:clamp(10px,3vw,17px);padding-bottom:14px}
+ .shelf img{aspect-ratio:720/996}
+ .shelf small{font-size:10px}
+ .shelf span{font-size:11px}
+}
+@media(max-width:400px){.shelf a{flex-basis:35vw}}
+
+#experiments button{min-height:32px}
+#experiments .sample{min-height:0}

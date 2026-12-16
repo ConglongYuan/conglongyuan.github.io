@@ -53,8 +53,11 @@
   venue: "Advanced Materials 37, 2507000"
   role: "co-first"
   url: "https://doi.org/10.1002/adma.202507000"
-  image: "/images/publications/am-2025-electro-thermo.webp"
-  image_alt: ""
+  image: "/images/research/story-thermo.webp"
+  image_alt: "Heliconical liquid crystals under electric and thermal control."
+  image_width: 1200
+  image_height: 750
+  figure_label: "Adapted figure"
 
 - id: "jcp-2025-thioether-dimers"
   year: 2025
@@ -75,8 +78,11 @@
   venue: "Advanced Optical Materials 13, 2500233"
   role: "corresponding"
   url: "https://doi.org/10.1002/adom.202500233"
-  image: "/images/publications/aom-2025-smectic-defects.webp"
-  image_alt: ""
+  image: "/images/research/story-defects.webp"
+  image_alt: "Surface relief and a patterned texture made with smectic defects."
+  image_width: 1200
+  image_height: 750
+  figure_label: "Adapted figure"
 
 - id: "col-2025-film-diffraction"
   year: 2025
@@ -141,8 +147,11 @@
   venue: "Nature Communications 13, 2712"
   role: "co-first"
   url: "https://doi.org/10.1038/s41467-022-30486-2"
-  image: "/images/publications/nc-2022-frequency-actuation.webp"
-  image_alt: ""
+  image: "/images/research/ncomms-2022-fig2.png"
+  image_alt: "Reflection colors and spectra at different electric field frequencies, with thermal measurements."
+  image_width: 1484
+  image_height: 1806
+  figure_label: "Fig. 2"
 
 - id: "col-2020-tunable-helicity"
   year: 2020
@@ -161,8 +170,11 @@
   venue: "Science Advances 5, eaax9501"
   role: "co-first"
   url: "https://doi.org/10.1126/sciadv.aax9501"
-  image: "/images/publications/sciadv-2019-soft-helix.webp"
-  image_alt: ""
+  image: "/images/research/sciadv-2019-fig4.jpg"
+  image_alt: "Reversible light-written patterns, field-tuned reflection colors and corresponding diffraction patterns."
+  image_width: 1500
+  image_height: 1789
+  figure_label: "Fig. 4"
 
 - id: "am-2017-photonic-crystal"
   year: 2017

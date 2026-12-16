@@ -10,7 +10,12 @@ excerpt: Experience, education and honors of Conglong Yuan.
 ---
 
 <div class="page-content" markdown="0">
-<div class="opening"><div><h1>Curriculum <em>vitae</em></h1><nav class="jump"><a href="#timeline">Timeline ↓</a><a href="#honors">Honors ↓</a><a href="mailto:conglongyuan@ecust.edu.cn">Email ↗</a></nav></div><p class="lead">I began as an optical engineer in Shanghai. I returned to ECUST for my Ph.D. and now study liquid crystals in the School of Physics.</p></div>
+<section class="spread">
+   <div class="bio"><h1>Curriculum <br><em>vitae</em></h1>
+    <p class="lead">I began as an optical engineer in Shanghai. I returned to ECUST for my Ph.D. and now study liquid crystals in the School of Physics.</p>
+    <nav class="jump"><a href="#timeline">Timeline ↓</a><a href="#honors">Honors ↓</a><a href="mailto:conglongyuan@ecust.edu.cn">Email ↗</a></nav></div>
+   <figure><a class="zoom" href="/assets/atelier/scholar-and-slide.webp" aria-label="Enlarge illustration"><img width="1903" height="826" src="/assets/atelier/scholar-and-slide.webp" alt="The illustrated scholar from my avatar holds a colorful glass slide up to the light."></a>
+   <figcaption><i>The scholar and the slide</i><small>AI illustration</small></figcaption></figure></section>
 <section class="ledger" id="timeline">
 <h2>Experience &amp; education</h2>
 <div class="entries">

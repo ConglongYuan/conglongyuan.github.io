@@ -8,7 +8,12 @@ excerpt: Grants, fellowships and patents in optics and liquid crystals.
 ---
 
 <div class="page-content" markdown="0">
-<div class="opening"><div><h1>Projects <em>&amp; Patents</em></h1><nav class="jump"><a href="#projects">Funding ↓</a><a href="#patents">Patents ↓</a></nav></div><p class="lead">My patents trace a path from displays with switchable viewing angles to stable liquid crystals and instruments for measuring polarized light.</p></div>
+<section class="spread">
+   <div class="bio"><h1>Projects <br><em>&amp; Patents</em></h1>
+    <p class="lead">My patents trace a path from displays with switchable viewing angles to stable liquid crystals and instruments for measuring polarized light.</p>
+    <nav class="jump"><a href="#projects">Funding ↓</a><a href="#patents">Patents ↓</a></nav></div>
+   <figure><a class="zoom" href="/assets/atelier/liquid-crystal-cell.webp" aria-label="Enlarge illustration"><img width="1962" height="801" src="/assets/atelier/liquid-crystal-cell.webp" alt="Light meets an ordered film of liquid crystal between two slides."></a>
+   <figcaption><i>A liquid-crystal cell</i><small>AI illustration</small></figcaption></figure></section>
 <section class="ledger" id="projects">
 <h2>Research funding</h2>
 <div class="entries">
